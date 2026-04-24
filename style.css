@@ -1,0 +1,28 @@
+body {
+    text-align: center;
+    background-color: #ffffff;
+}
+h1 { 
+    color: #4180ab;
+    border: solid;
+    border-color: #8ab3cf;
+    margin: 3%;
+}
+
+h2 {
+    color: #4180ab;
+    margin: 3%;
+    border: dashed;
+    border-color: #8ab3cf;
+}
+p {
+    color: #191013;
+    padding: 1%;
+}
+ul {
+    color: #191013;
+    padding: 1%;
+}
+footer {
+    color: #191013;
+}
